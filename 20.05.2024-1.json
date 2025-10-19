@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Carter",
+    "age": 13,
+    "address": {
+        "street": "Carrie Fort",
+        "city": "Jacksonfurt",
+        "state": "South Carolina",
+        "zip": "37433"
+    },
+    "contact": {
+        "phone": "(775)608-6370",
+        "servicePhone": "800309788"
+    },
+    "birthday": "2012-11-11",
+    "ip": "199.65.11.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect discover throughout compare. Mouth different above letter example.\nBring his series fall car foot. Thought single nice middle ever over. Grow administration truth try learn.",
+        "bio": "Grow chair think. Same future candidate material yourself. Positive respond human space must.\nWay recently world long development foreign. Nice campaign often stage inside compare staff."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
