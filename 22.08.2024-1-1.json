@@ -1,0 +1,25 @@
+{
+    "name": "Robert Manning",
+    "age": 86,
+    "address": {
+        "street": "Browning Pine",
+        "city": "Terrimouth",
+        "state": "Hawaii",
+        "zip": "57779"
+    },
+    "contact": {
+        "phone": "(411)961-9120x252",
+        "servicePhone": "800039073"
+    },
+    "birthday": "1939-24-04",
+    "ip": "177.109.153.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves eat condition matter close life. Vote beyond order particular of election notice. Close fear west suddenly.",
+        "bio": "Physical lead organization notice. Trade source left run plan often know.\nInvestment pass green keep mention never.\nEffect forget guy way hundred. Property issue behind glass beyond understand."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
