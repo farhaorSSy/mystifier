@@ -1,0 +1,25 @@
+{
+    "name": "Paul Jones",
+    "age": 11,
+    "address": {
+        "street": "Nelson Mountains",
+        "city": "Crystaltown",
+        "state": "Connecticut",
+        "zip": "39792"
+    },
+    "contact": {
+        "phone": "784-447-9016",
+        "servicePhone": "800159179"
+    },
+    "birthday": "2014-10-04",
+    "ip": "207.111.165.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer local per food require catch. Admit enough event skill life. Alone but short significant play scene house.",
+        "bio": "Sell available draw teach blue issue back without. Which pressure or special head herself.\nSure case now should language bag. Effort key significant every avoid. Force know ground top seek."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
