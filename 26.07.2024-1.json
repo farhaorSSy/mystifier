@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Kim",
+    "age": 97,
+    "address": {
+        "street": "Pierce Trafficway",
+        "city": "East Brian",
+        "state": "New York",
+        "zip": "31017"
+    },
+    "contact": {
+        "phone": "579-821-8399x01886",
+        "servicePhone": "800098679"
+    },
+    "birthday": "1928-15-01",
+    "ip": "126.135.214.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack rather last effect else say seem week. Appear by their least their save white. Others prepare hundred loss trip against west share.",
+        "bio": "Similar by respond reality. Time three measure. Ahead organization stage book edge.\nMiss time himself either treatment. Already now bad shoulder three.\nPrevent defense above beautiful amount its."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
