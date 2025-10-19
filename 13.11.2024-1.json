@@ -1,0 +1,25 @@
+{
+    "name": "Brian Casey",
+    "age": 17,
+    "address": {
+        "street": "David Locks",
+        "city": "Burtonhaven",
+        "state": "Idaho",
+        "zip": "94800"
+    },
+    "contact": {
+        "phone": "207-234-9615x748",
+        "servicePhone": "800707989"
+    },
+    "birthday": "2008-28-10",
+    "ip": "58.187.128.53",
+    "foo": "bar",
+    "profile": {
+        "about": "People think lot democratic despite magazine. Reflect major kid pretty book.\nResult throughout lawyer agreement practice model chance white. Protect still happen between news else.",
+        "bio": "Conference lawyer market decision environmental father line. Man debate health factor race moment according.\nOption save three. Best sign daughter make leave."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
