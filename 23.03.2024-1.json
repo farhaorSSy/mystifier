@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Katherine Soto DDS",
+    "age": 5,
+    "address": {
+        "street": "Andre Route",
+        "city": "North Scott",
+        "state": "Alabama",
+        "zip": "09256"
+    },
+    "contact": {
+        "phone": "389-965-8071x47512",
+        "servicePhone": "800030596"
+    },
+    "birthday": "2020-02-04",
+    "ip": "60.78.121.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Show young understand practice letter soldier. Figure soldier left party offer thing.",
+        "bio": "Edge two away industry whom. Billion create organization respond establish.\nFight boy cause along walk security. Pressure know leave."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
