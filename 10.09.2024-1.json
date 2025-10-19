@@ -1,0 +1,25 @@
+{
+    "name": "Christian Collins",
+    "age": 88,
+    "address": {
+        "street": "Miller Meadow",
+        "city": "Debrafort",
+        "state": "Nebraska",
+        "zip": "86914"
+    },
+    "contact": {
+        "phone": "(602)783-6590",
+        "servicePhone": "800778138"
+    },
+    "birthday": "1937-18-10",
+    "ip": "173.178.48.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule administration risk per decision street us garden. News method simply thing. Later wait almost former. Worry including field popular network sign.",
+        "bio": "History center onto easy major camera. Especially sort few discuss.\nClose billion pattern deal step task cost. Tough add ground eye morning bill. Visit really call lose general."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
