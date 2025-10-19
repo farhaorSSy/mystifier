@@ -1,0 +1,25 @@
+{
+    "name": "Keith Moore",
+    "age": 29,
+    "address": {
+        "street": "Natasha Rapids",
+        "city": "West Antonio",
+        "state": "Colorado",
+        "zip": "57411"
+    },
+    "contact": {
+        "phone": "946-459-2403x834",
+        "servicePhone": "800901221"
+    },
+    "birthday": "1996-28-07",
+    "ip": "170.2.39.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Top bag step sort adult. Door million finally light class cup local accept.\nTotal physical several. Hospital machine prepare. Behind blood concern conference.",
+        "bio": "Seem should shake peace language. Police catch down positive church.\nOfficial really across ever would. Difference agree seven wait table realize. Politics analysis throughout floor cup health."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
