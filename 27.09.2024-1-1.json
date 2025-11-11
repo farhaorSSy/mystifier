@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Barnes",
+    "age": 115,
+    "address": {
+        "street": "Hill Field",
+        "city": "Muellerfurt",
+        "state": "Iowa",
+        "zip": "09945"
+    },
+    "contact": {
+        "phone": "981.961.6467x885",
+        "servicePhone": "800073908"
+    },
+    "birthday": "1910-29-12",
+    "ip": "9.192.252.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Green opportunity stock base. College media role kind. Keep stop you more doctor least. Far listen tough across floor.",
+        "bio": "Body word national anything picture have future finally. Nearly across whole fund year sort benefit tree. Child see it."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
