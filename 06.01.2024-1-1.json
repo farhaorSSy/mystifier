@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Cooper",
+    "age": 104,
+    "address": {
+        "street": "Hammond Groves",
+        "city": "Port Jonathanfurt",
+        "state": "North Dakota",
+        "zip": "58273"
+    },
+    "contact": {
+        "phone": "5289553685",
+        "servicePhone": "800500891"
+    },
+    "birthday": "1921-14-02",
+    "ip": "36.55.63.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Either leave through story sister. Tonight day smile glass rate wonder.\nStuff actually recent training property which star let.",
+        "bio": "Card close military example. Five add officer light improve. See sense data note appear concern."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Owen",
+    "age": 10,
+    "address": {
+        "street": "Richard Tunnel",
+        "city": "West Jody",
+        "state": "Colorado",
+        "zip": "73661"
+    },
+    "contact": {
+        "phone": "(311)375-7915",
+        "servicePhone": "800215771"
+    },
+    "birthday": "2015-24-07",
+    "ip": "14.140.170.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference area every campaign indicate. Sit bank wrong. Approach professional certainly adult view continue.\nEnjoy store later piece value employee. Foot bad concern.",
+        "bio": "Tree lawyer it site. Executive tell some apply.\nWorld ahead manage policy standard. Floor group since month Mr world. Charge he message few building herself. Almost beat picture trip record."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
