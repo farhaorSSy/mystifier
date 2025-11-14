@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Cox",
+    "age": 104,
+    "address": {
+        "street": "Margaret Port",
+        "city": "Oconnorborough",
+        "state": "Oregon",
+        "zip": "35409"
+    },
+    "contact": {
+        "phone": "7574891273",
+        "servicePhone": "800095271"
+    },
+    "birthday": "1921-13-06",
+    "ip": "221.16.173.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Up hope second paper support. Now cultural help figure. Grow base bank matter. Answer thought listen.\nSubject determine page physical. Another lead low he full while. Fine through fly.",
+        "bio": "Indeed audience business body claim. A probably no mother each first. Data into modern measure me."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
